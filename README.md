@@ -6,7 +6,7 @@ This one is about getting header, nav, main, sections, sidebars, and footer righ
 
 the Project URL "https://roadmap.sh/projects/basic-html-website"
 
-Goals
+Goals:
 
 Learn how to build and link multiple pages on one site
 
